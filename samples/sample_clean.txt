@@ -1,0 +1,8 @@
+=== Public Meeting Summary ===
+Date: 2026-12-12
+Agenda:
+1. Review project milestones and sprint velocity.
+2. Finalize UI layout and documentation.
+3. Prepare final presentation slides for Software Engineering (Bravo).
+
+All tasks are on schedule. Release v2.0.1 is planned for next week.

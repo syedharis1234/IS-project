@@ -1,0 +1,15 @@
+=== Internal Team Notes (DO NOT SHARE) ===
+Project: Customer Portal Migration
+Date: 2026-12-12
+Build Version: v1.4.2
+
+Contacts:
+- Lead Developer: haris.uddin@hitms.edu.pk
+- QA Contact: warisha.khan@example.org
+- Helpdesk Phone: +92 300 1234567
+- US Office: (555) 867-5309
+
+Temporary Credentials:
+- db_password=Sup3rS3cret!2026
+- admin_pass: "Welcome#99"
+- staging_pin = 482910
